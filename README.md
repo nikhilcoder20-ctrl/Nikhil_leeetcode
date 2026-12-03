@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Enumeration
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -438,4 +441,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
