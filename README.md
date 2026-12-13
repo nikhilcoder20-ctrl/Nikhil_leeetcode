@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nikhilcoder20-ctrl/Nikhil_leeetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
